@@ -1,4 +1,4 @@
- > <> - Required arguments, [] - Optional arguments
+**<> - Required arguments, [] - Optional arguments**
 * :paperclip: `$tag <name>` - Triggers a tag
 * :pencil: `$addtag <name> <content>` - Adds a new tag
 * :pencil2: `$removetag <name>` - Removes a tag with given name
